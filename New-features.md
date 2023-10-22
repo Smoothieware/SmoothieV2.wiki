@@ -7,7 +7,7 @@ If Z is not specified the Z axis will move until told to stop (issuing a control
 
 If an index pin had been defined for the Encoder then the Z will start moving when the index pulse is received, this allows threading to be done without needing a thread dial.
 
-There is an additional ELS module which can display RPM and other data to a display, and can also setup some of the "Electronic Lead screw" type functions found on many Opensource projects. (Work in Progress).
+There is an additional ELS module which can display RPM and other data to a TM1638 display, and can also setup some of the "Electronic Lead screw" type functions found on many Opensource projects like Clough42. (Work in Progress).
 
 
 # Button Box
