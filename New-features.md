@@ -11,6 +11,7 @@ There is an additional ELS module which can display RPM and other data to a disp
 
 
 # Button Box
+This module is a limited version of the Switch module, but can handle matrix style keypads in additional to buttons. Mainly used to define macros that are gcodes defined to be executed on the press of a button (or keypad). Press and release can be handled and examples show using a button being used to jog an axis while being held down and stopping when released.
 
 # MPG
 This module allows a rotary encoder to be hooked up to two spare pins and directly control a stepper motor, where each click of the encoder is one step. Multiple encoders can be configured to control different axis.
