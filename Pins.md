@@ -112,20 +112,6 @@ pins used on the headers when selecting a function in the Firmware
 | PA5     | SPI0CK    |
 | PE9     | PWM1_1    |
 
-
-# Nucleo Board
-
-| Name       | pin     | comment      |
-| ---------- | ------- | --------     |
-| LED1       | PB0     |              |
-| LED2       | PE1     |              |
-| LED3       | PB14    |              |
-| BUT        | PC13    |              |
-| UART3_RX   | PD9     | Debug nucleo |
-| UART3_TX   | PD8     | Debug nucleo |
-| UART 1 RX  | PB8     |              |
-| UART 1 TX  | PB9     |              |
-
 # Prime Board builtins
 
 | function         | pin   | comment       |
