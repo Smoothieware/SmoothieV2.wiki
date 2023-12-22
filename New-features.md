@@ -5,7 +5,7 @@ This module adds the G33 Knnn gcode which will move the lathe Z axis in sync wit
 An optional Znnn parameter can be used which will specify how far the Z axis should move in sync with the spindle.
 If Z is not specified the Z axis will move until told to stop (issuing a control Y will do this).
 
-If an index pin had been defined for the Encoder then the Z will start moving when the index pulse is received, this allows threading to be done without needing a thread dial.
+If an index pin had been defined for the Encoder then the Z will start moving when the index pulse is received, this means that the leadscrew can be resynchronized with the spindle even after they have moved independently.
 
 There is an additional ELS module which can display RPM and other data to a TM1638 display, and can also setup some of the "Electronic Lead screw" type functions found on many Opensource projects like Clough42. (Work in Progress).
 
