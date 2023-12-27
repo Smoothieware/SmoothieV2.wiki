@@ -24,3 +24,7 @@ This module is a limited version of the Switch module, but can handle matrix sty
 
 # MPG
 This module allows a rotary encoder to be hooked up to two spare pins and directly control a stepper motor, where each click of the encoder is one step. Multiple encoders can be configured to control different axis.
+
+# Slaved axis
+Support for axis that have dual actuators (usually Z on 3d printers and Y on CNC machines), has been added. For instance the 4th motor driver can be connected to the second stepper motor of a dual Y axis system and configured to be a slave of the primary Y axis stepper. This would mean that the A axis would not be usable and any gcodes telling the A axis to move would be ignored. Currently the motors would need to be identical and have the same microsteps and steps/mm and most other settings would also need to be the same. Whenever Y is moved both motors would step the exact same number of steps. (In V1 this would be done by running the motors in parallel off the same motor driver, and this is still encouraged if the driver can handle the current of two motors).
+One advantage of running a slaved motor is that special commands can be used to move the slaved motor only, in order to align it. Once aligned an endstop can be added for the slaved actuator, and the offset between the endstop can be determined. Then another special command can be issued to home just the slaved actuator, then apply the offset to make the two actuators synchronized and aligned.
