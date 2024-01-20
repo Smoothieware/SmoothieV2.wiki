@@ -151,6 +151,7 @@ Commands
 |get status | print query information|
 |get temp | <bed,hotend> show temperature of hotend or bed|
 |get wcs | print WCS settings|
+|get volts | print out the voltages in the system|
 |load | <file> loads a configuration override file from specified name or config-override|
 |ls | [-s] <dir> lists directory contents (with size)|
 |md5sum | <file> prints md5 sum of the given file|
