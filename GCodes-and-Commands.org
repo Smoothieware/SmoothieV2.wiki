@@ -142,6 +142,7 @@ Commands
 |cat | <file> [limit] [-d 10] print contents of file with optional line limit and delay|
 |cd | <dir> change directory to dir|
 |config-set | <configuration_source> <configuration_setting> <value> set config as specified source is usually sd|
+|date | [YYMMDDhhmmss] set or get current date/time|
 |dfu | enter dfu boot loader|
 |fire | <0-100, off,status>  fire the laser at given power or return to auto|
 |get fk | [x,y,z] do forward kinematics on given coordinates using current arm solution|
