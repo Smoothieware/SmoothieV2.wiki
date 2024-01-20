@@ -1,4 +1,4 @@
-# GCodes
+GCodes
 
 |G0 | Move to the given coordinates|
 |G1 | Move to the given coordinates|
@@ -134,7 +134,7 @@
 |M958 | Report the current spindle PID parameters|
 |M999 | Reset from a halted state caused by limit switch|
 
-# Commands
+Commands
 
 |abort | abort currently running sd file|
 |break | break into debugger|
@@ -165,7 +165,7 @@
 |resume |  resume the suspended run|
 |rm | <file> delete file|
 |save | <file> saves a configuration override file as specified filename or as config-override|
-|set_temp | <bed|hotend> <temp> set temperature of hotend or bed|
+|set_temp | <bed,hotend> <temp> set temperature of hotend or bed|
 |suspend | [h] suspend the current run (leave heaters on if h specified)|
 |switch | <name> [value] return state of names switch, or set its state|
 |test acc | <axis> <units> <units/sec> moves the specified actuator the given number of units|
