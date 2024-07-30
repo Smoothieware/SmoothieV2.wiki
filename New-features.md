@@ -36,3 +36,33 @@ For example presume the Y axis has two actuators and the slaved actuator is on t
 4. Issue `G28.7 Y0` this will move the slaved actuator until it triggers the endstop, and it will report how far it moved (say 1.3mm)
 5. Set the trim for the Y axis to 1.3 by issuing `M666 Y1.3` then optionally save with `M500`
 6. To test rehome all axis, then issue `G28.7 Y1` this will home the slaved axis then move it back the offset found in the y trim value saved above. Recheck for the X gantry perpendicularity to the Y frame.
+
+# UARTS
+There are two sets of pins available that can be used either as another UART console or as a target for an echo command.
+
+* channel 0 is uart3 on pins PB11, PB8
+* channel 1 is uart4 on pins PH14, PB9
+
+To use as a console set this in the config.ini...
+
+    [uart console]
+    enable = true
+    console = true
+    channel = 1
+    baudrate = 115200
+    bits = 8
+    stop_bits = 1
+    parity = none
+
+To use as a target for `echo -1` use this...
+
+    [uart console]
+    enable = true
+    console = false
+    channel = 1
+    baudrate = 115200
+    bits = 8
+    stop_bits = 1
+    parity = none
+
+then `echo -1 hello world` will be written to the enabled auxiliary uart. Tbis can be used in switch and button-box commands.
