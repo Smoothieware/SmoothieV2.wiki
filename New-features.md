@@ -65,4 +65,4 @@ To use as a target for `echo -1` use this...
     stop_bits = 1
     parity = none
 
-then `echo -1 hello world` will be written to the enabled auxiliary uart. Tbis can be used in switch and button-box commands.
+then the command `echo -1 hello world` will write hello world to the enabled auxiliary uart. This can be used in switch and button-box commands.
