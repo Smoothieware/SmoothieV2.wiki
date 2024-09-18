@@ -21,6 +21,11 @@ There are several ways to do threading with the Lathe module depending on how th
 
 # Button Box
 This module is a limited version of the Switch module, but can handle matrix style keypads in additional to buttons. Mainly used to define macros that are gcodes defined to be executed on the press of a button (or keypad). Press and release can be handled and examples show using a button being used to jog an axis while being held down and stopping when released.
+There are some special commands that can be specified in a button box command...
+
+1. KILL - will issue an immediate kill
+2. SUSPEND - will suspend the current job, or resume if it is already suspended (toggles)
+3. $J STOP - will stop a continuous jog issued with $J -c ...
 
 # MPG
 This module allows a rotary encoder to be hooked up to two spare pins and directly control a stepper motor, where each click of the encoder is one step. Multiple encoders can be configured to control different axis.
