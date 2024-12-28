@@ -71,3 +71,14 @@ To use as a target for `echo -1` use this...
     parity = none
 
 then the command `echo -1 hello world` will write hello world to the enabled auxiliary uart. This can be used in switch and button-box commands.
+
+# G30 in GRBL mode
+
+If in config.txt `[motion control] nist_G30 = true` and in grbl mode:
+
+1. G30 does the NIST standard of moving to a predefined position which can be set with G30.1
+2. Issuing G30 when it is not set gives an error. 
+3. G30.1 can only be called if all the axis have been homed.
+4. $P will always do the simple probe even when not in grbl mode
+5. G30 P1 ... will still do the simple zprobe with the other arguments allowed with G30 probe
+
