@@ -26,7 +26,7 @@ GCodes
 |G28.7 | Home the slaved axis on the specified axis, set to 1 to adjust|
 |G29 | Tests the bed and outputs the bed heights. P selects the strategy to use|
 |G30 | Reprap: Z probe at current XY, [Zn] sets Z to n, [R1] probe in reverse, [L1] do not retract, [Fn]
-|G30 | GRBL: move to predefined position
+|G30 | GRBL: move to predefined position, NOTE if XYZ are specified they will be RELATIVE moves first, then all axis move to the saved position Only XYZ are saved if they are homable.
 |G30.1 | GRBL: Sets current position as the predefined position
 |G31 | Depends on leveling strategy selected, delta does delta grid|
 |G32 | Execute current leveling strategy or for delta do trim calibration|
