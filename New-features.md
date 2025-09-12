@@ -83,3 +83,9 @@ If in config.txt `[motion control] nist_G30 = true` and in grbl mode:
 5. $P will always do the simple probe even when not in grbl mode
 6. G30 P1 ... will still do the simple zprobe with the other arguments allowed with G30 probe
 
+# ed line editor
+
+This implements the very old ecce line editor to allow simple editing of text files (like config.ini). This editor is really quirky
+I'd prefer a better editor, but this was the only one that I could find that did not try to read the entire file into memory which
+would be a problem. Type %h to get help, %c saves the file to the specified outfile. As you have to specify the input file and output file
+you will need to delete the original file with rm and then rename the new file using mv (once you are happy the editing session was successful)
