@@ -89,3 +89,10 @@ This implements the very old ecce line editor to allow simple editing of text fi
 I'd prefer a better editor, but this was the only one that I could find that did not try to read the entire file into memory which
 would be a problem. Type %h to get help, %c saves the file to the specified outfile. As you have to specify the input file and output file
 you will need to delete the original file with rm and then rename the new file using mv (once you are happy the editing session was successful)
+Once you go past a line you can not go back very far due to it only reading in lines that it needs in a small buffer.
+A common sequence is to find a string then replace it with something else.
+For instance to uncomment the line #default_power ...
+    f/#default_power/
+    s/default_power/
+You can move forward lines with m and back with m-1 (but only so far)
+
