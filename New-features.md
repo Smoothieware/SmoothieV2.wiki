@@ -91,8 +91,11 @@ would be a problem. Type %h to get help, %c saves the file to the specified outf
 you will need to delete the original file with rm and then rename the new file using mv (once you are happy the editing session was successful)
 Once you go past a line you can not go back very far due to it only reading in lines that it needs in a small buffer.
 A common sequence is to find a string then replace it with something else.
+
 For instance to uncomment the line #default_power ...
-    f/#default_power/
-    s/default_power/
+
+    `f/#default_power/`
+    `s/default_power/`
+
 You can move forward lines with m and back with m-1 (but only so far)
 
