@@ -100,4 +100,4 @@ For instance to uncomment the line #default_power ...
     `s/default_power/`
 
 You can move forward lines with m and back with m-1 (but only so far)
-
+The manual can be found here https://history.dcs.ed.ac.uk/archive/apps/ecce/hmd/ldsecce.html
