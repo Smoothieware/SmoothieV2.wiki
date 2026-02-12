@@ -31,7 +31,7 @@ There are some special commands that can be specified in a button box command...
 This module allows a rotary encoder to be hooked up to two spare pins and directly control a stepper motor, where each click of the encoder is one step. Multiple encoders can be configured to control different axis.
 
 # Slaved axis
-Support for axis that have dual actuators (usually Z on 3d printers and Y on CNC machines), has been added. For instance the 4th motor driver can be connected to the second stepper motor of a dual Y axis system and configured to be a slave of the primary Y axis stepper. This would mean that the A axis would not be usable and any gcodes telling the A axis to move would be ignored. Currently the motors would need to be identical and have the same microsteps and steps/mm and most other settings would also need to be the same. Whenever Y is moved both motors would step the exact same number of steps. (In V1 this would be done by running the motors in parallel off the same motor driver, and this is still encouraged if the driver can handle the current of two motors).
+Support for axis that have dual actuators (usually Z on 3d printers and Y on CNC machines), has been added for the internal TMCxxx drivers only. For instance the 4th motor driver can be connected to the second stepper motor of a dual Y axis system and configured to be a slave of the primary Y axis stepper. This would mean that the A axis would not be usable and any gcodes telling the A axis to move would be ignored. Currently the motors would need to be identical and have the same microsteps and steps/mm and most other settings would also need to be the same. Whenever Y is moved both motors would step the exact same number of steps. (In V1 this would be done by running the motors in parallel off the same motor driver, and this is still encouraged if the driver can handle the current of two motors).
 One advantage of running a slaved motor is that special commands can be used to move the slaved motor only, in order to align it. Once aligned an endstop can be added for the slaved actuator, and the offset between the two endstops can be determined. Then another special command can be issued to home just the slaved actuator, (after the Y axis itself has been homed) then apply the offset to make the two actuators synchronized and aligned. Generally this is only needed to be done when the two actuators get out of alignment, which does not usually happen once they have been initially aligned, however when the motors lose power they may slip out of synch by a few microsteps each time.
 
 For example presume the Y axis has two actuators and the slaved actuator is on the A axis...
@@ -41,6 +41,8 @@ For example presume the Y axis has two actuators and the slaved actuator is on t
 4. Issue `G28.7 Y0` this will move the slaved actuator until it triggers the endstop, and it will report how far it moved (say 1.3mm)
 5. Set the trim for the Y axis to 1.3 by issuing `M666 Y1.3` then optionally save with `M500`
 6. To test rehome all axis, then issue `G28.7 Y1` this will home the slaved axis then move it back the offset found in the y trim value saved above. Recheck for the X gantry perpendicularity to the Y frame.
+
+**NOTE** that if using external drivers you simply wire the step/dir/en for both in parallel, there would be no need to slave the axis in firmware, even if it were supported.
 
 # UARTS
 There are two sets of pins available that can be used either as another UART console or as a target for an echo command.
