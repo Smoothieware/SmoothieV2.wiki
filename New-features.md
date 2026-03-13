@@ -103,3 +103,11 @@ For instance to uncomment the line #default_power ...
 
 You can move forward lines with m and back with m-1 (but only so far)
 The manual can be found here https://history.dcs.ed.ac.uk/archive/apps/ecce/hmd/ldsecce.html
+
+# Network
+The network is much more stable now than in V1 and uses a proper TCP stack.
+* A full FTP server is included which works well with filezilla and most ftp clients. 
+* The web server now supports websockets and uses them to talk to the smoothieboard.
+* There is also an NTP client to set the realtime clock from a time server.
+* A semi-telnet Shell is also enabled
+
