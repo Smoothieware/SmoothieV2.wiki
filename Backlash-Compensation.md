@@ -21,6 +21,7 @@ To have the backlash activated after each boot add the following to the config.i
 [motion control]
 backlash_enable = true    # set to true to enable backlash compensation on boot
 ```
+Backlash is not enabled by default unless the above is added to the config.
 
 You can turn backlash compensation off temporarily using `M425 P0` or turn on using `M425 P1`
 
