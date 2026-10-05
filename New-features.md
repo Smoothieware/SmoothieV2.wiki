@@ -121,5 +121,6 @@ The network is much more stable now than in V1 and uses a proper TCP stack.
 * DRO support for 7 segment LEDS using MAX7219 drivers, make a display that can show current XYZ (ABC) positions on nice big led displays. Two connection modes are supported. cascaded modules or a cs per module.
 * Added Fault inputs to button box
 * Added direct MPG control of axis
+* Feed hold and cycle start, ! and ~ causes instant pause (with some deceleration to avoid step loss)
+* Backlash compensation
 
- 
